@@ -22,9 +22,9 @@ export default function FloatingActionButtons() {
         <ArrowUp className="w-4 h-4 font-black" />
       </button>
 
-      {/* KakaoTalk 1:1 Official Biz Channel Chat */}
+      {/* KakaoTalk 1:1 Official Biz Channel */}
       <a
-        href={BRAND_INFO.links.kakaoChat}
+        href={BRAND_INFO.links.kakaoChannel}
         target="_blank"
         rel="noopener noreferrer"
         className="h-10 sm:h-11 w-[138px] sm:w-44 rounded-full bg-[#FEE500]/75 hover:bg-[#FEE500] text-[#3C1E1E] font-black text-xs sm:text-sm shadow-sm backdrop-blur-sm flex items-center justify-center gap-1.5 transition-all transform hover:-translate-y-0.5 group border border-[#E5C800]/90 shrink-0"
