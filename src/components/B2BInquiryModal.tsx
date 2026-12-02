@@ -78,7 +78,7 @@ export default function B2BInquiryModal({ isOpen, onClose }: B2BInquiryModalProp
             </div>
             <div>
               <h3 className="text-lg font-bold">B2B 대량구매 및 조경 납품 문의</h3>
-              <p className="text-xs text-stone-300">농업회사법인 주식회사 황금낭 본사 직영 상담</p>
+              <p className="text-xs text-stone-300">농업회사법인 황금낭 본사 직영 상담</p>
             </div>
           </div>
           <button

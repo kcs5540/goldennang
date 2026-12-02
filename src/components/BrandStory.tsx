@@ -13,7 +13,7 @@ export default function BrandStory() {
     {
       icon: <Award className="w-7 h-7 text-teal-600" />,
       title: '7년 이상의 농원 노하우',
-      description: '농업회사법인 주식회사 황금낭의 전문 마스터들이 접목부터 수형까지 엄격하게 품질을 관리합니다.',
+      description: '농업회사법인 황금낭의 전문 마스터들이 접목부터 수형까지 엄격하게 품질을 관리합니다.',
     },
     {
       icon: <ShieldCheck className="w-7 h-7 text-emerald-600" />,

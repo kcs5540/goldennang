@@ -122,7 +122,7 @@ export default function Header() {
                 </span>
               </span>
               <span className="text-[11px] text-stone-500 font-medium -mt-0.5 whitespace-nowrap">
-                농업회사법인 주식회사 황금낭
+                농업회사법인 황금낭
               </span>
             </div>
           </Link>

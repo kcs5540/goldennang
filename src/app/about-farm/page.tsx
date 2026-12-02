@@ -23,13 +23,13 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '농장 소개 | 농업회사법인 주식회사 황금낭',
+  title: '농장 소개 | 농업회사법인 황금낭',
   description: '제주 서귀포시 토평동에 위치한 황금낭 농장 소개. 천혜의 서귀포 자연환경, 7년 노하우 접목 기술, 첨단 스마트 온실과 명품 유실수 재배 철학.',
   alternates: {
     canonical: '/about-farm',
   },
   openGraph: {
-    title: '농장 소개 | 농업회사법인 주식회사 황금낭',
+    title: '농장 소개 | 농업회사법인 황금낭',
     description: '제주 서귀포 토평동 직송 명품 감귤나무·애플망고 농원 황금낭 소개.',
     url: 'https://goldennang.vercel.app/about-farm',
   },
@@ -71,7 +71,7 @@ export default function AboutFarmPage() {
     },
     {
       year: '법인 전환',
-      title: '농업회사법인 주식회사 황금낭 설립',
+      title: '농업회사법인 황금낭 설립',
       description: '농업 경영체 정식 등록 및 전문 농업법인 체계 구축, 체계적인 품질 규격화 완성'
     },
     {
@@ -136,7 +136,7 @@ export default function AboutFarmPage() {
                 </h2>
                 <div className="space-y-4 text-stone-600 text-sm sm:text-base leading-relaxed">
                   <p>
-                    안녕하십니까, <strong>농업회사법인 주식회사 황금낭</strong> 대표 신현주입니다.
+                    안녕하십니까, <strong>농업회사법인 황금낭</strong> 대표 신현주입니다.
                   </p>
                   <p>
                     제주에서 &apos;낭&apos;은 나무를 뜻합니다. 예로부터 우리 조상들은 집안에 노란 귤이 주렁주렁 열린 나무를 두면 황금이 굴러들어오고 복이 깃든다고 믿었습니다.
@@ -151,7 +151,7 @@ export default function AboutFarmPage() {
 
                 <div className="pt-4 border-t border-stone-100 flex items-center justify-between">
                   <div>
-                    <p className="text-xs text-stone-400 font-semibold">농업회사법인 주식회사 황금낭</p>
+                    <p className="text-xs text-stone-400 font-semibold">농업회사법인 황금낭</p>
                     <p className="text-base font-bold text-stone-800 mt-0.5">대표이사 신현주</p>
                   </div>
                   <span className="text-xs font-bold px-3 py-1.5 bg-teal-50 text-teal-700 rounded-lg border border-teal-200">

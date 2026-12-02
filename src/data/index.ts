@@ -1,7 +1,7 @@
 import { Product, BannerItem } from '@/types';
 
 export const BRAND_INFO = {
-  name: '농업회사법인 주식회사 황금낭',
+  name: '농업회사법인 황금낭',
   brandName: '황금낭 (GOLDEN NANG)',
   ceo: '신현주',
   address: '제주특별자치도 서귀포시 토평남로27번길 44 (토평동)',

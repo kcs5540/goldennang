@@ -140,7 +140,7 @@ export default function Footer() {
               <p><strong className="text-stone-300">운영시간:</strong> {BRAND_INFO.businessHours}</p>
             </div>
             <p className="pt-2 text-[11px] text-stone-500">
-              ※ 본 사이트의 모든 콘텐츠, 상품 이미지, 디자인 저작권은 농업회사법인 주식회사 황금낭에 있습니다.
+              ※ 본 사이트의 모든 콘텐츠, 상품 이미지, 디자인 저작권은 농업회사법인 황금낭에 있습니다.
             </p>
           </div>
         </div>

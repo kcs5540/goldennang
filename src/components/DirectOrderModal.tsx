@@ -268,7 +268,7 @@ export default function DirectOrderModal({ isOpen, onClose }: DirectOrderModalPr
                   </a>
                 </p>
                 <p className="text-[11px] text-teal-800 bg-teal-50 py-1.5 px-3 rounded-lg border border-teal-200">
-                  🛡️ 직거래 입금은 오직 <strong>&apos;농업회사법인 주식회사 황금낭&apos;</strong> 공식 법인계좌로만 진행됩니다.
+                  🛡️ 직거래 입금은 오직 <strong>&apos;농업회사법인 황금낭&apos;</strong> 공식 법인계좌로만 진행됩니다.
                 </p>
               </div>
             </form>
