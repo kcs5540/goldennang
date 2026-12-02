@@ -86,6 +86,7 @@ export default function RootLayout({
       BRAND_INFO.links.instagram,
       BRAND_INFO.links.blog,
       BRAND_INFO.links.cafe,
+      BRAND_INFO.links.kakaoChannel,
     ],
     priceRange: '₩₩',
     openingHoursSpecification: [
