@@ -88,6 +88,17 @@ export default function Footer() {
                   <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
                 </svg>
               </a>
+              <a
+                href={BRAND_INFO.links.kakaoChannel}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-9 h-9 rounded-xl bg-[#FEE500]/20 hover:bg-[#FEE500] text-[#FEE500] hover:text-[#3C1E1E] border border-[#FEE500]/50 flex items-center justify-center transition-colors"
+                title="카카오톡 공식 채널"
+              >
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 3C6.477 3 2 6.463 2 10.736c0 2.752 1.825 5.166 4.572 6.535-.199.742-.722 2.69-.826 3.106-.129.515.189.508.397.37.163-.109 2.596-1.763 3.648-2.478.716.102 1.454.156 2.209.156 5.523 0 10-3.463 10-7.736C22 6.463 17.523 3 12 3z" />
+                </svg>
+              </a>
             </div>
           </div>
 

@@ -22,7 +22,21 @@ export default function FloatingActionButtons() {
         <ArrowUp className="w-4 h-4 font-black" />
       </button>
 
-      {/* 1:1 Live Chat Option (Naver TalkTalk / Kakao) */}
+      {/* KakaoTalk 1:1 Official Biz Channel Chat */}
+      <a
+        href={BRAND_INFO.links.kakaoChat}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="h-10 sm:h-11 w-[138px] sm:w-44 rounded-full bg-[#FEE500]/75 hover:bg-[#FEE500] text-[#3C1E1E] font-black text-xs sm:text-sm shadow-sm backdrop-blur-sm flex items-center justify-center gap-1.5 transition-all transform hover:-translate-y-0.5 group border border-[#E5C800]/90 shrink-0"
+        title="카카오톡 공식 채널 1:1 상담"
+      >
+        <svg className="w-4 h-4 fill-[#3C1E1E] shrink-0" viewBox="0 0 24 24">
+          <path d="M12 3C6.477 3 2 6.463 2 10.736c0 2.752 1.825 5.166 4.572 6.535-.199.742-.722 2.69-.826 3.106-.129.515.189.508.397.37.163-.109 2.596-1.763 3.648-2.478.716.102 1.454.156 2.209.156 5.523 0 10-3.463 10-7.736C22 6.463 17.523 3 12 3z" />
+        </svg>
+        <span className="tracking-tight text-[#3C1E1E] font-extrabold">카카오톡 상담</span>
+      </a>
+
+      {/* 1:1 Live Chat Option (Naver TalkTalk) */}
       <a
         href={BRAND_INFO.links.talkTalk}
         target="_blank"

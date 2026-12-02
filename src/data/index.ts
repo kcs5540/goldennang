@@ -15,7 +15,8 @@ export const BRAND_INFO = {
     smartstore: 'https://smartstore.naver.com/goldennang',
     coupang: 'https://link.coupang.com/re/SHOPPAGESHAREVID?pageKey=A00490832&lptag=A00490832&sourceType2=brandstore_share&title=%EB%A7%9D%EA%B3%A0%EB%A7%88%EC%9D%84%20%ED%99%A9%EA%B8%88%EB%82%AD&destUrl=https%3A%2F%2Fshop.coupang.com%2Fvid%2FA00490832%3Fsource%3Dbrandstore_share',
     talkTalk: 'https://talk.naver.com/ct/w4h3f0', // 스마트스토어 1:1 톡톡 연동
-    kakaoChannel: 'https://pf.kakao.com/_goldennang', // 카카오톡 채널 1:1 채팅
+    kakaoChannel: 'https://pf.kakao.com/_DWuGT', // 카카오톡 공식 비즈채널
+    kakaoChat: 'https://pf.kakao.com/_DWuGT/chat', // 카카오톡 1:1 채팅 바로가기
     cafe: 'https://cafe.naver.com/goldennang',
     blog: 'https://blog.naver.com/goldennang',
     instagram: 'https://www.instagram.com/jeju_goldennang/',
