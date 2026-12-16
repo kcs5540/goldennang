@@ -20,7 +20,7 @@ export const BRAND_INFO = {
     cafe: 'https://cafe.naver.com/goldennang',
     blog: 'https://blog.naver.com/goldennang',
     instagram: 'https://www.instagram.com/jeju_goldennang/',
-    youtube: 'https://www.youtube.com/channel/UCgZpYSxJntQFsWgFoNZnkCw',
+    youtube: 'https://www.youtube.com/@goldennang',
     naverPlace: 'https://naver.me/58HeGT28',
   },
   logos: {
