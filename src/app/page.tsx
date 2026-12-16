@@ -6,6 +6,7 @@ import SafetyPackaging from '@/components/SafetyPackaging';
 import CustomerReviews from '@/components/CustomerReviews';
 import GrowingGuide from '@/components/GrowingGuide';
 import FAQSection from '@/components/FAQSection';
+import ShortsGallery from '@/components/ShortsGallery';
 import NoticeSection from '@/components/NoticeSection';
 import FarmMap from '@/components/FarmMap';
 import Footer from '@/components/Footer';
@@ -22,6 +23,7 @@ export default function Home() {
         <SafetyPackaging />
         <CustomerReviews />
         <GrowingGuide />
+        <ShortsGallery />
         <NoticeSection />
         <FAQSection />
         <FarmMap />
