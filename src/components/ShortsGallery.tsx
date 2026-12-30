@@ -18,16 +18,41 @@ interface ShortsItem {
 }
 
 const FEATURED_SHORTS: ShortsItem = {
-  id: '261216-applemango-history',
-  title: '제주 애플망고 30년 역사, 그 중심엔 서귀포 황금낭!',
-  subtitle: '1990년대 초 서귀포에서 시작된 플로리다 어윈(Irwin) 품종의 기적과 집에서도 키우는 애플망고 이야기',
-  date: '2026.12.16',
-  youtubeUrl: 'https://youtube.com/shorts/Gpq2x_TLBes?si=Jcw5UmIcddopTCbh',
-  embedId: 'Gpq2x_TLBes',
-  blogUrl: 'https://blog.naver.com/csjeju/224518882634',
-  thumbnail: '/images/shorts_thumb_261216_applemango.jpg',
-  badge: 'NEW · 26.12.16',
+  id: '261230-applemango-value',
+  title: '망고 1박스 값으로 평생 따 먹는 나무?! 제주 황금낭 애플망고나무 화분',
+  subtitle: '한 알에 2~3만 원 하는 생과 대신, 매년 꽃과 붉은 열매의 기쁨을 선물하는 정품 어윈(Irwin) 접목묘 이야기',
+  date: '2026.12.30',
+  youtubeUrl: 'https://youtube.com/shorts/mZTEa_iBK_k?si=S4h1ySsaOy6yxxW_',
+  embedId: 'mZTEa_iBK_k',
+  blogUrl: 'https://blog.naver.com/csjeju/224536493922',
+  thumbnail: '/images/shorts_thumb_261230_applemango_value.jpg',
+  badge: 'NEW · 26.12.30',
 };
+
+const ARCHIVE_SHORTS: ShortsItem[] = [
+  {
+    id: '261223-new-year-goldennang',
+    title: "2027년 새해, 거실에 '황금낭'을 들이면 복이 들어오는 이유!",
+    subtitle: '사계절 푸르고 황금빛 열매가 열리는 살아있는 제주 감귤나무·애플망고나무 선물',
+    date: '2026.12.23',
+    youtubeUrl: 'https://youtube.com/shorts/vQX7Bz2eqvU',
+    embedId: 'vQX7Bz2eqvU',
+    blogUrl: 'https://blog.naver.com/csjeju/224528644540',
+    thumbnail: '/images/shorts_thumb_261223_newyear.jpg',
+    badge: '26.12.23',
+  },
+  {
+    id: '261216-applemango-history',
+    title: '제주 애플망고 30년 역사, 그 중심엔 서귀포 황금낭!',
+    subtitle: '1990년대 초 서귀포에서 시작된 플로리다 어윈(Irwin) 품종의 기적과 집에서도 키우는 애플망고 이야기',
+    date: '2026.12.16',
+    youtubeUrl: 'https://youtube.com/shorts/Gpq2x_TLBes?si=Jcw5UmIcddopTCbh',
+    embedId: 'Gpq2x_TLBes',
+    blogUrl: 'https://blog.naver.com/csjeju/224518882634',
+    thumbnail: '/images/shorts_thumb_261216_applemango.jpg',
+    badge: '26.12.16',
+  },
+];
 
 export default function ShortsGallery() {
   const [playingId, setPlayingId] = useState<string | null>(null);
@@ -112,8 +137,7 @@ export default function ShortsGallery() {
             <p className="text-sm sm:text-base text-stone-300 leading-relaxed">
               {FEATURED_SHORTS.subtitle}
               <br />
-              따뜻한 서귀포 기후를 믿고 시작된 30년의 도전부터, 집 거실·베란다에서도 키울 수 있는
-              2~3년생 어윈 접목묘목과 고당도 완숙 생과까지 한눈에 만나보세요.
+              거실 햇빛만 잘 들면 사계절 푸르게 자라며, 집들이·개업·승진 선물로도 사랑받는 제주 서귀포 직송 애플망고나무를 만나보세요.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
@@ -145,6 +169,68 @@ export default function ShortsGallery() {
               <span>📱 직통모바일: <strong className="text-amber-300">010-2690-5574</strong></span>
             </div>
           </div>
+        </div>
+
+        {/* Previous Shorts Archive */}
+        <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+          {ARCHIVE_SHORTS.map((item) => (
+            <div
+              key={item.id}
+              className="flex flex-col sm:flex-row gap-5 items-center bg-stone-800/50 border border-stone-700/70 rounded-2xl p-5 hover:border-amber-500/40 transition-colors"
+            >
+              <button
+                type="button"
+                onClick={() => setPlayingId(item.embedId)}
+                aria-label={`${item.title} 재생`}
+                className="group relative w-32 shrink-0 aspect-[9/16] rounded-xl overflow-hidden border border-stone-600 cursor-pointer"
+              >
+                <Image
+                  src={item.thumbnail}
+                  alt={item.title}
+                  fill
+                  sizes="128px"
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
+                  <div className="w-10 h-10 rounded-full bg-red-600/90 flex items-center justify-center shadow-lg">
+                    <Play className="w-4 h-4 text-white fill-white ml-0.5" />
+                  </div>
+                </div>
+                <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-stone-950/80 text-amber-300 text-[10px] font-bold">
+                  {item.badge}
+                </span>
+              </button>
+
+              <div className="flex-1 space-y-2.5 text-center sm:text-left">
+                <h4 className="text-base sm:text-lg font-bold text-white leading-snug">
+                  {item.title}
+                </h4>
+                <p className="text-xs sm:text-sm text-stone-400 line-clamp-2">
+                  {item.subtitle}
+                </p>
+                <div className="flex flex-wrap justify-center sm:justify-start gap-2 pt-1">
+                  <a
+                    href={item.youtubeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-stone-700 hover:bg-stone-600 text-amber-300 text-xs font-bold transition-colors"
+                  >
+                    <Film className="w-3.5 h-3.5" />
+                    <span>쇼츠 보기</span>
+                  </a>
+                  <a
+                    href={item.blogUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-stone-700 hover:bg-stone-600 text-emerald-300 text-xs font-bold transition-colors"
+                  >
+                    <BookOpen className="w-3.5 h-3.5" />
+                    <span>블로그 글</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 
